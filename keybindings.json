@@ -1,0 +1,5 @@
+[{
+    "key": "ctrl+2",
+    "command": "editor.action.rename",
+    "when": "editorTextFocus"
+}]

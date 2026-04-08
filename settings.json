@@ -1,0 +1,189 @@
+{
+    "workbench.colorTheme": "Palenight Operator",
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.inlineSuggest.enabled": true,
+    "editor.rulers": [120, 150],
+    "workbench.colorCustomizations": {
+        "scrollbarSlider.background": "#edb97e",
+        "editorRuler.foreground": "#ff4081",
+        "list.inactiveSelectionForeground": "#e742e7",
+        "list.activeSelectionForeground": "#FFFFFF",
+        // "list.foreground": "#DDDDDD", // <- This sets the default text color in explorer
+        "sideBar.foreground": "#DDDDDD" // <- This also affects file name color in sidebar
+    },
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "[python]": {
+	    "files.trimTrailingWhitespace": true,
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            // Why does the next line make saving slow?
+            // "source.fixAll": "explicit",
+            "source.organizeImports": "explicit",
+            "source.sortImports": "explicit",
+        },
+    },
+    "python.languageServer": "Pylance",
+    "black-formatter.args": [
+        "--line-length",
+        "150",
+    ],
+    "isort.args":["--profile", "black"],
+    "vim.autoindent": true,
+    "vim.neovimUseConfigFile": true,
+    "vim.enableNeovim": true,
+    "vim.insertModeKeyBindings": [
+        {
+            "before": ["j", "j"],
+            "after": ["<esc>"]
+        },
+        {
+            "before": [":", "m", "-", "<esc>", "<CR>"],
+            "after": ["<S-k>"]
+        },
+        {
+            "before": [":", "m", "+", "<esc>", "<CR>"],
+            "after": ["<S-j>"]
+        }
+    ],
+    "vim.normalModeKeyBindings": [
+        {
+            "before": ["e", "l"],
+            "after": ["$"]
+        },
+        {
+            "before": ["m", "l"],
+            "after": ["a", "<space>", "<esc>"]
+        },
+        {
+            "before": ["b", "l"],
+            "after": ["^"]
+        },
+        {
+            "before": ["k", "o", "<esc>", "j"],
+            "after": ["<S-k>"]
+        },
+        {
+            "before": [":", "m", "+", "<CR>"],
+            "after": ["<S-j>"]
+        },
+        {
+            "before": ["n", "l"],
+            "after": ["$", "a", "<CR>", "<esc>"]
+        }
+    ],
+    "vim.visualModeKeyBindings": [
+        {
+            "before": ["e", "l"],
+            "after": ["$"]
+        },
+        {
+            "before": ["b", "l"],
+            "after": ["^"]
+        }
+    ],
+    "indenticator.inner.showIndentGuide": true,
+    "indenticator.color.dark": "#a1102b",
+    "indenticator.inner.color.dark": "#10a115",
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.git": false
+    },
+    "files.trimTrailingWhitespace": true,
+    "files.trimFinalNewlines": true,
+    "search.exclude": {
+        "**/node_modules": false
+    },
+    "notebook.lineNumbers": "on",
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": true,
+        "scminput": false
+    },
+    "vscode-pets.theme": "beach",
+    "python.defaultInterpreterPath": "~/.pyenv/versions/phd_base/bin/python",
+    "editor.fontFamily": "Fira Code, Menlo, Monaco, 'Courier New', monospace",
+    "editor.fontLigatures": true,
+    "better-comments.tags": [
+        {
+            "tag": "!",
+            "color": "#FF2D00",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "?",
+            "color": "#3498DB",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "//",
+            "color": "#474747",
+            "strikethrough": true,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "todo",
+            "color": "#FF8C00",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "*",
+            "color": "#A922E6",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        // {
+        //     "tag": "@",
+        //     "color": "#44FC42",
+        //     "strikethrough": false,
+        //     "underline": true,
+        //     "backgroundColor": "transparent",
+        //     "bold": false,
+        //     "italic": true
+        // },
+        {
+            "tag": "^",
+            "color": "#44FC42",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": true
+        },
+        {
+            "tag": "%",
+            "color": "#DB2490",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": true
+        }
+    ],
+    "vim.smartRelativeLine": true,
+    "github.copilot.editor.enableAutoCompletions": true,
+    "editor.accessibilitySupport": "off",
+    "git.terminalAuthentication": false,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "expand",
+    "python.analysis.autoIndent": false,
+}
