@@ -1,0 +1,45 @@
+{
+	"name": "tokyo-night-pro",
+	"displayName": "Tokyo Night Pro",
+	"description": "A clean version of Tokyo Night with improved shades and better contrast",
+	"publisher": "marnix",
+	"version": "1.1.4",
+	"engines": {
+		"vscode": "^1.60.0"
+	},
+	"icon": "images/icon.png",
+	"author": {
+		"name": "Manix Koops",
+		"email": "marnixkoops@gmail.com",
+		"url": "https://github.com/marnixkoops"
+	},
+	"repository": {
+		"url": "https://github.com/marnixkoops/tokyo-night-pro",
+		"type": "git"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Tokyo Night Pro",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Tokyo Night Pro-color-theme.json"
+			}
+		]
+	},
+	"__metadata": {
+		"id": "86927e01-3231-406f-9352-d3380e8a1797",
+		"publisherId": "e06b2e79-ca0c-43f7-bbfe-6e7247841229",
+		"publisherDisplayName": "Marnix Koops",
+		"targetPlatform": "undefined",
+		"isApplicationScoped": false,
+		"isPreReleaseVersion": false,
+		"hasPreReleaseVersion": false,
+		"installedTimestamp": 1731701243830,
+		"pinned": false,
+		"preRelease": false,
+		"source": "gallery"
+	}
+}

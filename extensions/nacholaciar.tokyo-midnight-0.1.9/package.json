@@ -1,0 +1,62 @@
+{
+	"name": "tokyo-midnight",
+	"displayName": "Tokyo Midnight",
+	"description": "Tokyo Night, pero con impacto más claro.",
+	"version": "0.1.9",
+	"publisher": "nacholaciar",
+	"license": "MIT",
+	"keywords": [
+		"theme",
+		"contrast",
+		"dark",
+		"midnight",
+		"tokyo",
+		"clean"
+	],
+	"icon": "icon.png",
+	"homepage": "https://github.com/nacholaciar/tokyo-midnight",
+	"repository": {
+		"url": "https://github.com/nacholaciar/tokyo-midnight",
+		"type": "git"
+	},
+	"bugs": {
+		"url": "https://github.com/nacholaciar/tokyo-midnight/issues"
+	},
+	"galleryBanner": {
+		"color": "#1f2335",
+		"theme": "dark"
+	},
+	"engines": {
+		"vscode": "^1.17.0"
+	},
+	"categories": [
+		"Themes",
+		"Other"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Tokyo Midnight",
+				"uiTheme": "vs-dark",
+				"path": "./themes/tokyo-midnight-color-theme.json"
+			}
+		]
+	},
+	"scripts": {
+		"package": "vsce package",
+		"publish": "vsce publish"
+	},
+	"__metadata": {
+		"id": "cffc450b-8b68-477a-81d2-6c7f41f6ff6d",
+		"publisherId": "d1aa90de-d26a-44a5-b24f-d56f2a0b1804",
+		"publisherDisplayName": "nacholaciar",
+		"targetPlatform": "undefined",
+		"isApplicationScoped": false,
+		"isPreReleaseVersion": false,
+		"hasPreReleaseVersion": false,
+		"installedTimestamp": 1731701266541,
+		"pinned": false,
+		"preRelease": false,
+		"source": "gallery"
+	}
+}
